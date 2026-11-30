@@ -3338,6 +3338,13 @@
  ],
  "links": [
   {
+   "section": "site",
+   "label": "BioResumido 3D - Archaea",
+   "icon": "🦠",
+   "url": "https://bioresumido.com/estrutura/microbiologia/archaea",
+   "desc": "Modelos biológicos em 3D · o site exige login"
+  },
+  {
    "section": "notebooks",
    "label": "Biologia 1º ano",
    "icon": "🧬",
