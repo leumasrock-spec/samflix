@@ -90,7 +90,7 @@ def pl(slug, t):
             "url": f"https://www.youtube.com/playlist?list={c['playlist']}", "icon": c['icon']}
 grupos = []
 grupos.append({"slug":"apoio-series","label":"Playlists por série","icon":"🎓","desc":"aulas longas de Biologia organizadas por ano","items":[
-  pl('medio-longas','Biologia Ensino Médio – Aulas Longas (40 min+)'), pl('primeiro-ano-longas','Biologia Primeiro Ano – Aulas Longas (40 min+)'),
+  pl('medio-longas','Biologia Ensino Médio – Aulas Longas (40 min+)'), pl('primeiro-ano-longas','Biologia Primeiro Ano – Aulas Longas'),
   pl('segundo-ano-longas','Biologia Segundo Ano – Aulas Longas'), pl('terceiro-ano-longas','Biologia Terceiro Ano – Aulas Longas')]})
 BLOG = "https://leumasrock.blogspot.com/"
 posts = json.load(open(D/'data/blog_posts.json'))
