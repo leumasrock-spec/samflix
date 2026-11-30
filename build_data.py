@@ -3,6 +3,11 @@
 import json, re
 # Só ignora placeholders do yt-dlp ([Private video], [Deleted video], ...), não títulos reais como "[Resumo] ..."
 SKIP_TITLE = re.compile(r'^\[(Private|Deleted|Unavailable|Blocked).*\]$', re.I)
+# Material de apoio que o professor pediu para tirar do site
+HIDE_LINK = re.compile(
+    r'ifa|projeto integrador|provas e avalia|planejamento escolar|plano mensal|plano anual',
+    re.I,
+)
 cats=[
  ("PLiefZK1VyHwCDOau6tEvwgPH8ijgRljnr","celula","Biologia – Estrutura Celular","🔬","Samuel Rocha"),
  ("PLiefZK1VyHwDGoUTU4kvmH3WFhFs4lTfN","genetica","Genética","🧬","Samuel Rocha"),
@@ -10,6 +15,10 @@ cats=[
  ("PLQ_N0msRRr9o","corpo","Sistemas do Corpo","🫀","Samuel Rocha"),
  ("PLC8Licfb4CyU","ciencias","Ciências","🌱","Samuel Rocha"),
  ("PLiefZK1VyHwC3VOExpnsXE5Ij37Ok1Aad","quimica","Ciência – Química 9º ano","⚗️","Samuel Rocha"),
+ ("PLiefZK1VyHwARTDaNz9_IoeRVpHeAEBhd","periodica","Ciências – Tabela periódica","🧪","Samuel Rocha"),
+ ("PLeoquCMS-lsw","discovery","Canal Discovery","📺","Samuel Rocha"),
+ ("PLfya8PnF3c4Y","animais","Animais exóticos","🦎","Samuel Rocha"),
+ ("PLPIoLgkWJ_0I","culturas","Cultura e povos do mundo","🌍","Samuel Rocha"),
  ("PLYVSodBzQ5vo","leis","Leis Ambientais – Estudo","⚖️","Samuel Rocha"),
  ("PLHtEsGd9bQgT8ktUG9k5GMpDZmHE4DNNp","fiscal","Fiscal Ambiental","🌳","Luanda Medeiros"),
  ("PL_3Omi8Qsh0Uj03F2onoo2cjhUF7bteZi","direito","Direito Ambiental","🏛️","Supremo"),
@@ -24,5 +33,13 @@ out.append({"slug":"saneamento","label":"Saneamento – vídeos de referência",
  "videos":[{"id":"OzS8VZS3Axs","t":"Sistema de Abastecimento de Água para iniciantes","c":"Trecos de Engenharia"},
   {"id":"Cse-8p1R6Cs","t":"Episódio #2 – Tipos de reservatórios","c":"Eng. Aldo Gaiotto"},
   {"id":"f61JxBM8wrY","t":"Estação de Tratamento de Esgoto – Como funciona","c":"ITEC CURSOS"}]})
-links=[l for l in json.load(open('/workspace/acesso-pdf/links.json')) if l['section'] not in ('self','sunflix','samflix')]
+links=[]
+for l in json.load(open('/workspace/acesso-pdf/links.json')):
+    if l['section'] in ('self','sunflix','samflix'):
+        continue
+    if HIDE_LINK.search(l.get('label') or ''):
+        print('oculto:', l['label'])
+        continue
+    links.append(l)
 json.dump({"cats":out,"links":links},open('data/samflix.json','w'),ensure_ascii=False,indent=1)
+print('links', len(links))
