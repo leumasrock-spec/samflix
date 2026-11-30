@@ -19,6 +19,7 @@ cats=[
  ("PLIMhX7GUY0ZI","medio-longas","Biologia Ensino Médio – Aulas Longas (40 min+)","🎓","Samuel Rocha"),
  ("PLQp8E3i-WgS0","primeiro-ano-longas","Biologia Primeiro Ano – Aulas Longas (40 min+)","📘","Samuel Rocha"),
  ("PLfLQNEbzMRss","segundo-ano-longas","Biologia Segundo Ano – Aulas Longas","📗","Samuel Rocha"),
+ ("PLSuISMS9vuL8","terceiro-ano-longas","Biologia Terceiro Ano – Aulas Longas","📙","Samuel Rocha"),
  ("PLeoquCMS-lsw","discovery","Canal Discovery","📺","Samuel Rocha"),
  ("PLfya8PnF3c4Y","animais","Animais exóticos","🦎","Samuel Rocha"),
  ("PLPIoLgkWJ_0I","culturas","Cultura e povos do mundo","🌍","Samuel Rocha"),
@@ -26,11 +27,23 @@ cats=[
  ("PLHtEsGd9bQgT8ktUG9k5GMpDZmHE4DNNp","fiscal","Fiscal Ambiental","🌳","Luanda Medeiros"),
  ("PL_3Omi8Qsh0Uj03F2onoo2cjhUF7bteZi","direito","Direito Ambiental","🏛️","Supremo"),
 ]
+# resumo curto exibido sob o título (só onde definido)
+DESC={"terceiro-ano-longas":'32 aulas, 2 por tema, com prioridade para ecologia: núcleo e divisão celular, reprodução humana, genética (Mendel, heredograma, heranças sexuais, grupos sanguíneos, biotecnologia), evolução e especiação, e ecologia (fluxo de energia, ciclos biogeoquímicos, relações ecológicas, unidades de conservação, mudanças climáticas).'}
+def fmt(s):
+    s=int(s or 0); h,m,sec=s//3600,(s%3600)//60,s%60
+    return f"{h}:{m:02d}:{sec:02d}" if h else f"{m}:{sec:02d}"
+DUR={"terceiro-ano-longas"}  # categorias que mostram a duração no card
 out=[]
 for pid,slug,label,icon,owner in cats:
     d=json.load(open(f'/tmp/pl_{pid}.json'))
     vids=[{"id":e["id"],"t":e["title"],"c":e.get("channel") or ""} for e in d["entries"] if e.get("title") and not SKIP_TITLE.match(e["title"])]
-    out.append({"slug":slug,"label":label,"icon":icon,"owner":owner,"playlist":pid,"orig":d["title"],"videos":vids})
+    if slug in DUR:
+        dd={e["id"]:e.get("duration") for e in d["entries"]}
+        for v in vids:
+            if dd.get(v["id"]): v["d"]=fmt(dd[v["id"]])
+    cat={"slug":slug,"label":label,"icon":icon,"owner":owner,"playlist":pid,"orig":d["title"],"videos":vids}
+    if slug in DESC: cat["desc"]=DESC[slug]
+    out.append(cat)
     print(label,len(vids))
 out.append({"slug":"saneamento","label":"Saneamento – vídeos de referência","icon":"💧","owner":"Drive: videos.txt","playlist":None,"orig":"videos.txt",
  "videos":[{"id":"OzS8VZS3Axs","t":"Sistema de Abastecimento de Água para iniciantes","c":"Trecos de Engenharia"},

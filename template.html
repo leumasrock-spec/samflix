@@ -61,6 +61,8 @@ main{position:relative;z-index:3;margin-top:-6vh;padding-bottom:40px}
 .card .num{position:absolute;top:6px;left:6px;background:#000a;color:var(--sun2);font-weight:800;font-size:12px;padding:2px 7px;border-radius:4px}
 .card .pl{position:absolute;top:calc(250px*9/16/2 - 22px);left:calc(50% - 22px);width:44px;height:44px;border-radius:50%;background:var(--sun);color:#1b1205;display:flex;align-items:center;justify-content:center;font-size:18px;opacity:0;transform:scale(.6);transition:.25s}
 .card:hover .pl{opacity:1;transform:scale(1)}
+.card .dur{position:absolute;top:calc(250px*9/16 - 26px);right:6px;background:#000c;color:#fff;font-weight:700;font-size:12px;padding:2px 6px;border-radius:4px}
+.row .cdesc{padding:0 4vw;margin:-4px 0 0;color:var(--mut);font-size:14px;max-width:1100px}
 .card .meta{padding:8px 10px 10px}
 .card .t{font-weight:700;font-size:14px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:35px}
 .card .c{font-size:12px;color:var(--mut);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -116,8 +118,8 @@ if(BF&&BF.cats.length){chips.insertAdjacentHTML('beforeend',`<a class="chip" hre
 D.cats.forEach(c=>{total+=c.videos.length;
  chips.insertAdjacentHTML('beforeend',`<a class="chip" href="#${c.slug}">${c.icon} ${esc(c.label)}</a>`);
  const ytl=c.playlist?`<a class="yt" href="https://www.youtube.com/playlist?list=${c.playlist}" target="_blank" rel="noopener">Abrir playlist no YouTube ↗</a>`:'';
- main.insertAdjacentHTML('beforeend',`<section class="row" id="${c.slug}" data-cat="${c.slug}"><h2>${c.icon} ${esc(c.label)} <small>${c.videos.length} vídeos${c.owner!=='Samuel Rocha'?' · '+esc(c.owner):''}</small>${ytl}</h2>
- <div class="track-wrap"><button class="arrow l" aria-label="Anterior">‹</button><div class="track">${c.videos.map((v,i)=>`<a class="card" href="${yt(v.id)}" target="_blank" rel="noopener" data-s="${esc((v.t+' '+v.c+' '+c.label).toLowerCase())}" title="${esc(v.t)}"><img class="th" loading="lazy" src="${th(v.id)}" alt=""><span class="num">${i+1}</span><span class="pl">▶</span><div class="meta"><div class="t">${esc(v.t)}</div><div class="c">${esc(v.c)}</div></div></a>`).join('')}</div><button class="arrow r" aria-label="Próximo">›</button></div></section>`);
+ main.insertAdjacentHTML('beforeend',`<section class="row" id="${c.slug}" data-cat="${c.slug}"><h2>${c.icon} ${esc(c.label)} <small>${c.videos.length} vídeos${c.owner!=='Samuel Rocha'?' · '+esc(c.owner):''}</small>${ytl}</h2>${c.desc?`<p class="cdesc">${esc(c.desc)}</p>`:''}
+ <div class="track-wrap"><button class="arrow l" aria-label="Anterior">‹</button><div class="track">${c.videos.map((v,i)=>`<a class="card" href="${yt(v.id)}" target="_blank" rel="noopener" data-s="${esc((v.t+' '+v.c+' '+c.label).toLowerCase())}" title="${esc(v.t)}"><img class="th" loading="lazy" src="${th(v.id)}" alt=""><span class="num">${i+1}</span>${v.d?`<span class="dur">${v.d}</span>`:''}<span class="pl">▶</span><div class="meta"><div class="t">${esc(v.t)}</div><div class="c">${esc(v.c)}</div></div></a>`).join('')}</div><button class="arrow r" aria-label="Próximo">›</button></div></section>`);
 });
 chips.insertAdjacentHTML('beforeend',`<a class="chip" href="#material">📚 Material de apoio</a>`);
 main.insertAdjacentHTML('beforeend',`<section class="row" id="material"><h2>📚 Material de apoio <small>notebooks, pastas do Drive e sites de apoio</small></h2><div class="links">${D.links.map(l=>`<a class="lk" href="${esc(l.url)}" target="_blank" rel="noopener"><span class="ic">${l.icon||'🔗'}</span><span>${esc(l.label)}<span class="s">${esc(l.desc||(l.section==='notebooks'?'Notebook (NotebookLM)':'Pasta no Google Drive'))}</span></span></a>`).join('')}</div></section>`);
