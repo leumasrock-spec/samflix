@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Gera data/samflix.json a partir dos JSONs do yt-dlp em /tmp/pl_<id>.json (yt-dlp --extractor-args youtube:lang=pt --flat-playlist -J)."""
-import json
+import json, re
+# Só ignora placeholders do yt-dlp ([Private video], [Deleted video], ...), não títulos reais como "[Resumo] ..."
+SKIP_TITLE = re.compile(r'^\[(Private|Deleted|Unavailable|Blocked).*\]$', re.I)
 cats=[
  ("PLiefZK1VyHwCDOau6tEvwgPH8ijgRljnr","celula","Biologia – Estrutura Celular","🔬","Samuel Rocha"),
  ("PLiefZK1VyHwDGoUTU4kvmH3WFhFs4lTfN","genetica","Genética","🧬","Samuel Rocha"),
@@ -15,7 +17,7 @@ cats=[
 out=[]
 for pid,slug,label,icon,owner in cats:
     d=json.load(open(f'/tmp/pl_{pid}.json'))
-    vids=[{"id":e["id"],"t":e["title"],"c":e.get("channel") or ""} for e in d["entries"] if e.get("title") and not e["title"].startswith("[")]
+    vids=[{"id":e["id"],"t":e["title"],"c":e.get("channel") or ""} for e in d["entries"] if e.get("title") and not SKIP_TITLE.match(e["title"])]
     out.append({"slug":slug,"label":label,"icon":icon,"owner":owner,"playlist":pid,"orig":d["title"],"videos":vids})
     print(label,len(vids))
 out.append({"slug":"saneamento","label":"Saneamento – vídeos de referência","icon":"💧","owner":"Drive: videos.txt","playlist":None,"orig":"videos.txt",
