@@ -57,12 +57,6 @@ for l in json.load(open('/workspace/acesso-pdf/links.json')):
         print('oculto:', l['label'])
         continue
     links.append(l)
-links.insert(0, {
-    "section": "site",
-    "label": "BioResumido 3D - Biologia",
-    "icon": "🧫",
-    "url": "https://bioresumido.com/",
-    "desc": "Todos os modelos biológicos em 3D (citologia, vírus, histologia e mais) · o site exige login para abrir os modelos",
-})
+# BioResumido 3D agora é seção própria (build_extras.py)
 json.dump({"cats":out,"links":links},open('data/samflix.json','w'),ensure_ascii=False,indent=1)
 print('links', len(links))

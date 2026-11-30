@@ -89,6 +89,14 @@ footer b{color:var(--sun)}
 .card.poster .bft{position:absolute;left:0;right:0;bottom:0;padding:40px 10px 10px;background:linear-gradient(0deg,#070a08f0 30%,#070a0800)}
 .card.poster .t{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:20px;letter-spacing:.5px;line-height:1.05;min-height:0}
 .card.poster .badge{position:absolute;top:8px;right:8px;background:#2fd37a;color:#062010;font-weight:800;font-size:11px;padding:2px 7px;border-radius:4px}
+
+#bioresumido{background:radial-gradient(ellipse at 80% 0%,#3fc1c933 0,transparent 55%),linear-gradient(180deg,#071a20 0%,#0a1f26 100%);border-top:1px solid #3fc1c944;border-bottom:1px solid #3fc1c944;padding:26px 0 6px;margin:0 0 34px}
+.brlogo{font-family:'Bebas Neue',sans-serif;font-size:46px;letter-spacing:2px;line-height:1;color:#eef7f8}.brlogo b{color:var(--aqua);font-weight:400}
+.brnote{display:inline-block;background:#f2a33a22;border:1px solid #f2a33a66;color:var(--sun2);font-size:13px;font-weight:700;padding:3px 10px;border-radius:20px}
+.card.br .th{object-fit:contain;background:radial-gradient(circle at 50% 45%,#1b7a8555 0,#0b2129 70%);padding:8px}
+.card.br.over .th{object-fit:cover;padding:0}
+.card .tile{aspect-ratio:16/9;width:100%;display:flex;align-items:center;justify-content:center;font-size:64px;background:linear-gradient(135deg,#1b7a85,#123c47 55%,#0f2e38)}
+#material .row h2{font-size:19px}
 @media(max-width:760px){.card.poster{width:150px}.card.poster .pl{top:calc(150px*16/9/2 - 22px)}.bflogo{font-size:40px}}
 </style>
 </head>
@@ -115,6 +123,11 @@ if(BF)BF.cats.forEach(c=>c.videos.forEach(v=>{v.poster=IMG(v.poster);v.banner=IM
 if(BF&&BF.cats.length){chips.insertAdjacentHTML('beforeend',`<a class="chip" href="#bioflix" style="color:#8fefb8">🎬 BioFlix</a>`);
  main.insertAdjacentHTML('beforeend',`<section id="bioflix"><div class="bfhead"><div class="bflogo">BIO<b>FLIX</b></div><p>Documentários de Biologia prontos para a aula — ${BF.cats.reduce((a,c)=>a+c.videos.length,0)} documentários em ${BF.cats.length} áreas.</p><a class="bfbtn" href="${BF.site}" target="_blank" rel="noopener">Abrir o BioFlix original ↗</a></div>${BF.cats.map(c=>{bftotal+=c.videos.length;return `<section class="row" id="${c.slug}" data-cat="${c.slug}"><h2>${c.icon} ${esc(c.label)} <small>${c.videos.length} ${c.videos.length>1?'documentários':'documentário'}</small></h2>
  <div class="track-wrap"><button class="arrow l" aria-label="Anterior">‹</button><div class="track">${c.videos.map(v=>`<a class="card poster" href="${yt(v.id)}" target="_blank" rel="noopener" data-s="${esc((v.t+' '+v.yt+' '+v.c+' bioflix '+c.label+' '+v.sin).toLowerCase())}" title="${esc(v.t+' — '+v.sin)}"><img class="th" loading="lazy" src="${v.poster||th(v.id,'hqdefault')}" alt=""><span class="badge">BIOFLIX</span><span class="pl">▶</span><div class="bft"><div class="t">${esc(v.t)}</div><div class="c">${esc(v.c)}</div></div></a>`).join('')}</div><button class="arrow r" aria-label="Próximo">›</button></div></section>`}).join('')}</section>`);}
+
+const BR=D.bioresumido;
+if(BR&&BR.cats.length){chips.insertAdjacentHTML('beforeend',`<a class="chip" href="#bioresumido" style="color:#7fe3ea">🧫 BioResumido 3D</a>`);
+ main.insertAdjacentHTML('beforeend',`<section id="bioresumido"><div class="bfhead"><div class="brlogo">BIORESUMIDO <b>3D</b></div><p>Modelos 3D de Biologia por assunto — ${BR.cats.reduce((a,c)=>a+c.items.length-1,0)} modelos em ${BR.cats.length} áreas. <span class="brnote">🔒 ${esc(BR.note)}</span></p><a class="bfbtn" style="border-color:#3fc1c9;color:#7fe3ea" href="${BR.site}" target="_blank" rel="noopener">Abrir o BioResumido ↗</a></div>${BR.cats.map(c=>`<section class="row" id="${c.slug}" data-cat="${c.slug}"><h2>${c.icon} ${esc(c.label)} <small>${c.items.length-1} modelos · ${esc(c.desc)}</small></h2>
+ <div class="track-wrap"><button class="arrow l" aria-label="Anterior">‹</button><div class="track">${c.items.map(v=>`<a class="card br${v.over?' over':''}" href="${esc(v.url)}" target="_blank" rel="noopener" data-s="${esc((v.t+' '+v.sub+' '+c.label+' bioresumido 3d').toLowerCase())}" title="${esc(v.t+' — '+BR.note)}"><img class="th" loading="lazy" src="${esc(v.img)}" alt=""><span class="pl">↗</span><div class="meta"><div class="t">${esc(v.t)}</div><div class="c">${esc(v.sub)} · 🔒 exige login</div></div></a>`).join('')}</div><button class="arrow r" aria-label="Próximo">›</button></div></section>`).join('')}</section>`);}
 D.cats.forEach(c=>{total+=c.videos.length;
  chips.insertAdjacentHTML('beforeend',`<a class="chip" href="#${c.slug}">${c.icon} ${esc(c.label)}</a>`);
  const ytl=c.playlist?`<a class="yt" href="https://www.youtube.com/playlist?list=${c.playlist}" target="_blank" rel="noopener">Abrir playlist no YouTube ↗</a>`:'';
@@ -122,7 +135,9 @@ D.cats.forEach(c=>{total+=c.videos.length;
  <div class="track-wrap"><button class="arrow l" aria-label="Anterior">‹</button><div class="track">${c.videos.map((v,i)=>`<a class="card" href="${yt(v.id)}" target="_blank" rel="noopener" data-s="${esc((v.t+' '+v.c+' '+c.label).toLowerCase())}" title="${esc(v.t)}"><img class="th" loading="lazy" src="${th(v.id)}" alt=""><span class="num">${i+1}</span>${v.d?`<span class="dur">${v.d}</span>`:''}<span class="pl">▶</span><div class="meta"><div class="t">${esc(v.t)}</div><div class="c">${esc(v.c)}</div></div></a>`).join('')}</div><button class="arrow r" aria-label="Próximo">›</button></div></section>`);
 });
 chips.insertAdjacentHTML('beforeend',`<a class="chip" href="#material">📚 Material de apoio</a>`);
-main.insertAdjacentHTML('beforeend',`<section class="row" id="material"><h2>📚 Material de apoio <small>notebooks, pastas do Drive e sites de apoio</small></h2><div class="links">${D.links.map(l=>`<a class="lk" href="${esc(l.url)}" target="_blank" rel="noopener"><span class="ic">${l.icon||'🔗'}</span><span>${esc(l.label)}<span class="s">${esc(l.desc||(l.section==='notebooks'?'Notebook (NotebookLM)':'Pasta no Google Drive'))}</span></span></a>`).join('')}</div></section>`);
+const AP=D.apoio||[];
+main.insertAdjacentHTML('beforeend',`<section id="material"><div class="row" style="margin-bottom:6px"><h2>📚 Material de apoio <small>playlists por série, blog, notebooks e pastas do Drive</small></h2></div>${AP.map(g=>`<section class="row" id="${g.slug}"><h2>${g.icon} ${esc(g.label)} <small>${g.items.length} itens · ${esc(g.desc)}</small></h2>
+ <div class="track-wrap"><button class="arrow l" aria-label="Anterior">‹</button><div class="track">${g.items.map(v=>`<a class="card" href="${esc(v.url)}" target="_blank" rel="noopener" title="${esc(v.t)}">${v.img?`<img class="th" loading="lazy" src="${esc(v.img)}" alt="">`:`<div class="tile">${v.icon||'🔗'}</div>`}<span class="pl">↗</span><div class="meta"><div class="t">${esc(v.t)}</div><div class="c">${esc(v.sub)}</div></div></a>`).join('')}</div><button class="arrow r" aria-label="Próximo">›</button></div></section>`).join('')}</section>`);
 document.querySelectorAll('.track-wrap').forEach(w=>{const t=w.querySelector('.track');
  w.querySelector('.l').onclick=()=>t.scrollBy({left:-t.clientWidth*.85});w.querySelector('.r').onclick=()=>t.scrollBy({left:t.clientWidth*.85});});
 // hero
