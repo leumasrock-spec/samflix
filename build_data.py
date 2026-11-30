@@ -45,10 +45,10 @@ for l in json.load(open('/workspace/acesso-pdf/links.json')):
     links.append(l)
 links.insert(0, {
     "section": "site",
-    "label": "BioResumido 3D - Archaea",
-    "icon": "🦠",
-    "url": "https://bioresumido.com/estrutura/microbiologia/archaea",
-    "desc": "Modelos biológicos em 3D · o site exige login",
+    "label": "BioResumido 3D - Biologia",
+    "icon": "🧫",
+    "url": "https://bioresumido.com/",
+    "desc": "Todos os modelos biológicos em 3D (citologia, vírus, histologia e mais) · o site exige login para abrir os modelos",
 })
 json.dump({"cats":out,"links":links},open('data/samflix.json','w'),ensure_ascii=False,indent=1)
 print('links', len(links))
