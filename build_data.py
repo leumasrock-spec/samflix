@@ -18,6 +18,7 @@ cats=[
  ("PLiefZK1VyHwARTDaNz9_IoeRVpHeAEBhd","periodica","Ciências – Tabela periódica","🧪","Samuel Rocha"),
  ("PLIMhX7GUY0ZI","medio-longas","Biologia Ensino Médio – Aulas Longas (40 min+)","🎓","Samuel Rocha"),
  ("PLQp8E3i-WgS0","primeiro-ano-longas","Biologia Primeiro Ano – Aulas Longas (40 min+)","📘","Samuel Rocha"),
+ ("PLfLQNEbzMRss","segundo-ano-longas","Biologia Segundo Ano – Aulas Longas","📗","Samuel Rocha"),
  ("PLeoquCMS-lsw","discovery","Canal Discovery","📺","Samuel Rocha"),
  ("PLfya8PnF3c4Y","animais","Animais exóticos","🦎","Samuel Rocha"),
  ("PLPIoLgkWJ_0I","culturas","Cultura e povos do mundo","🌍","Samuel Rocha"),
