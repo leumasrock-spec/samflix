@@ -1126,6 +1126,209 @@
    ]
   },
   {
+   "slug": "terceiro-ano-longas",
+   "label": "Biologia Terceiro Ano – Aulas Longas",
+   "icon": "📙",
+   "owner": "Samuel Rocha",
+   "playlist": "PLSuISMS9vuL8",
+   "orig": "Biologia Terceiro Ano – Aulas Longas",
+   "videos": [
+    {
+     "id": "nJr2ixAnisw",
+     "t": "Núcleo Celular | Biologia | Prof. Paulo Jubilut",
+     "c": "Paulo Jubilut",
+     "d": "25:51"
+    },
+    {
+     "id": "dDa_o2_A8QU",
+     "t": "MITOSE E MEIOSE | Divisão Celular | Diferenças",
+     "c": "Kennedy Ramos",
+     "d": "40:49"
+    },
+    {
+     "id": "qIrgCdR_ges",
+     "t": "GAMETOGÊNESE - Espermatogênese e Ovocitogênese -Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "25:39"
+    },
+    {
+     "id": "BNJ5CfyANfY",
+     "t": "CICLO MENSTRUAL | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "29:56"
+    },
+    {
+     "id": "tUtj4HIg4Wo",
+     "t": "INTRODUÇÃO À GENÉTICA - Genética | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "42:42"
+    },
+    {
+     "id": "5WYppSqaCrE",
+     "t": "INTRODUÇÃO À GENÉTICA - CONCEITOS - Biologia com o Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "37:04"
+    },
+    {
+     "id": "3SmyPBbmRmQ",
+     "t": "1 LEI DE MENDEL - Genética | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "44:00"
+    },
+    {
+     "id": "qg6ly6ocYJs",
+     "t": "2ª LEI DE MENDEL - GENÉTICA - Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "43:40"
+    },
+    {
+     "id": "RAoelAQZgaw",
+     "t": "HEREDOGRAMA | GENEALOGIA | Prof. Paulo Jubilut",
+     "c": "Paulo Jubilut",
+     "d": "37:36"
+    },
+    {
+     "id": "8nPQhC_ZxEo",
+     "t": "Heredogramas - Aula 03 - Módulo II: Genética | Prof. Gui",
+     "c": "Prof. Guilherme Goulart - Biologia",
+     "d": "24:01"
+    },
+    {
+     "id": "1o7weCgWFCE",
+     "t": "HERANÇA LIGADA AO SEXO Parte 01 - HERANÇA SEXUAL - Genética - Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "38:38"
+    },
+    {
+     "id": "FiPH4nfD_Zs",
+     "t": "Herança Sexual - Aula 14 - Módulo II: Genética | Prof. Gui",
+     "c": "Prof. Guilherme Goulart - Biologia",
+     "d": "23:26"
+    },
+    {
+     "id": "YHVGww7D7Ig",
+     "t": "SISTEMA ABO e RH - TIPOS SANGUÍNEOS - Aula | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "42:00"
+    },
+    {
+     "id": "WBrIhmLmdI8",
+     "t": "SISTEMA ABO - TIPOS SANGUÍNEOS - GENÉTICA - Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "30:19"
+    },
+    {
+     "id": "RDmb9OXtS4w",
+     "t": "BIOTECNOLOGIA | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "45:14"
+    },
+    {
+     "id": "oJsr0jMdKE4",
+     "t": "Engenharia Genética e Biotecnologia",
+     "c": "Descomplica",
+     "d": "45:43"
+    },
+    {
+     "id": "IY_jnYvbY0g",
+     "t": "EVOLUÇÃO - Lamarckismo, Darwinismo e Neodarwinismo| Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "43:59"
+    },
+    {
+     "id": "lyTTSvcF0is",
+     "t": "Conceitos fundamentais de Lamarckismo x Darwinismo ENEM 2026 (didática mágica do Professor Assaad)",
+     "c": "Pedro Assaad | ENEM 2026",
+     "d": "32:28"
+    },
+    {
+     "id": "c4a6xfgngYs",
+     "t": "ESPECIAÇÃO - Alopátrica e Simpátrica - Evolução | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "29:17"
+    },
+    {
+     "id": "LeZbv0dSd3o",
+     "t": "Filogenia e Cladogramas - Aula 09 - Módulo III: Evolução e Classificação dos Seres | Prof. Gui",
+     "c": "Prof. Guilherme Goulart - Biologia",
+     "d": "23:34"
+    },
+    {
+     "id": "Z5cll6n3hHw",
+     "t": "ECOLOGIA - INTRODUÇÃO E CONCEITOS | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "45:35"
+    },
+    {
+     "id": "XvdePktAui8",
+     "t": "Conceitos Básicos da ECOLOGIA | Prof. Paulo Jubilut",
+     "c": "Paulo Jubilut",
+     "d": "25:50"
+    },
+    {
+     "id": "QQAqN7qL8Yg",
+     "t": "CADEIA ALIMENTAR E TEIA ALIMENTAR - ECOLOGIA | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "33:25"
+    },
+    {
+     "id": "IYhoJRyzijg",
+     "t": "Pirâmide Ecológica: Por Que 3 Águias Custam 6 Milhões de Plantas?",
+     "c": "Paulo Jubilut",
+     "d": "23:28"
+    },
+    {
+     "id": "Vgi5iW6fi48",
+     "t": "CICLO DA ÁGUA E CICLO DO CARBONO | Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "33:26"
+    },
+    {
+     "id": "WNtCkBjJ7EI",
+     "t": "CICLO DO NITROGÊNIO - CICLOS BIOGEOQUÍMICOS | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "23:00"
+    },
+    {
+     "id": "cpmcIciaIWc",
+     "t": "RELAÇÕES ECOLÓGICAS - Harmônicas e Desarmônicas | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "22:11"
+    },
+    {
+     "id": "-0Vog0Hizro",
+     "t": "Relações ecológicas - Aula 10 - Módulo VIII: Ecologia | Prof. Gui",
+     "c": "Prof. Guilherme Goulart - Biologia",
+     "d": "32:50"
+    },
+    {
+     "id": "-g__AvIyio0",
+     "t": "SNUC - Conceitos, Diretrizes e Categorias de Unidades de Conservação",
+     "c": "Bora Aprender: Meio Ambiente",
+     "d": "51:36"
+    },
+    {
+     "id": "V2nVs_KukTs",
+     "t": "Tipos de Unidades de Conservação (SNUC)",
+     "c": "HomeBio FEIS",
+     "d": "31:46"
+    },
+    {
+     "id": "vzDWFsfrFGY",
+     "t": "Aquecimento Global e Mudanças Climáticas",
+     "c": "Paulo Jubilut",
+     "d": "28:21"
+    },
+    {
+     "id": "rjT6fs8HezE",
+     "t": "Efeito Estufa (Parte 1): Enem em Dose Dupla",
+     "c": "Portal do Enem",
+     "d": "22:47"
+    }
+   ],
+   "desc": "32 aulas, 2 por tema, com prioridade para ecologia: núcleo e divisão celular, reprodução humana, genética (Mendel, heredograma, heranças sexuais, grupos sanguíneos, biotecnologia), evolução e especiação, e ecologia (fluxo de energia, ciclos biogeoquímicos, relações ecológicas, unidades de conservação, mudanças climáticas)."
+  },
+  {
    "slug": "discovery",
    "label": "Canal Discovery",
    "icon": "📺",
