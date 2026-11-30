@@ -952,7 +952,7 @@
   },
   {
    "slug": "primeiro-ano-longas",
-   "label": "Biologia Primeiro Ano – Aulas Longas (40 min+)",
+   "label": "Biologia Primeiro Ano – Aulas Longas",
    "icon": "📘",
    "owner": "Samuel Rocha",
    "playlist": "PLQp8E3i-WgS0",
@@ -961,79 +961,197 @@
     {
      "id": "VwRVOcqWo2o",
      "t": "Biologia do Zero: CITOLOGIA - QG do ENEM",
-     "c": "Portal do Enem"
+     "c": "Portal do Enem",
+     "d": "1:03:40"
     },
     {
      "id": "Tgkw1xDEhM0",
      "t": "Membrana plasmática e organelas",
-     "c": "Descomplica"
+     "c": "Descomplica",
+     "d": "2:04:55"
     },
     {
      "id": "n0i0UYyl6VA",
      "t": "AO VIVO - Bioquímica no ENEM | Prof. Kennedy Ramos",
-     "c": "Kennedy Ramos"
+     "c": "Kennedy Ramos",
+     "d": "56:06"
     },
     {
      "id": "Gw96RNs0f9k",
      "t": "Metabolismo celular - Biologia da célula | Biologia do zero para ENEM",
-     "c": ""
+     "c": "Estratégia ENEM e Vestibulares",
+     "d": "1:38:18"
     },
     {
      "id": "mZ7dv3UKIGo",
      "t": "RESPIRAÇÃO CELULAR - Aula completa | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "49:47"
     },
     {
      "id": "IVDQ1uLsCVY",
      "t": "Citologia II: fotossíntese, respiração e fermentação",
-     "c": "Descomplica"
+     "c": "Descomplica",
+     "d": "2:03:00"
     },
     {
      "id": "UT-PutAvWa4",
      "t": "Mitose e Meiose e Ciclo celular - Aula completa e aprofundada",
-     "c": "fabiologos"
+     "c": "fabiologos",
+     "d": "1:11:32"
     },
     {
      "id": "qICdzkBH0j8",
      "t": "Tudo de embriologia em 2 horas",
-     "c": "BIOATP"
+     "c": "BIOATP",
+     "d": "2:14:30"
     },
     {
      "id": "wueWU4NO5PQ",
      "t": "Fisiologia Humana no ENEM 2026: digestão, sangue, hormônios e ciclo menstrual | Guilherme Goulart",
-     "c": "Descomplica"
+     "c": "Descomplica",
+     "d": "1:05:31"
     },
     {
      "id": "YH6bPUF2MBE",
      "t": "Métodos Contraceptivos: Tipos, Como Funcionam e Cuidados | Aula Completa | Prof. Gui",
-     "c": "Prof. Guilherme Goulart - Biologia"
+     "c": "Prof. Guilherme Goulart - Biologia",
+     "d": "1:03:13"
     },
     {
      "id": "HuX4YySqRmg",
      "t": "SISTEMA DIGESTÓRIO | Prof. Paulo Jubilut",
-     "c": "Paulo Jubilut"
+     "c": "Paulo Jubilut",
+     "d": "41:02"
     },
     {
      "id": "EomqdYxppY4",
      "t": "Sistema Excretor | Prof. Paulo Jubilut",
-     "c": "Paulo Jubilut"
+     "c": "Paulo Jubilut",
+     "d": "44:44"
     },
     {
      "id": "50IwZWtXUx4",
      "t": "SISTEMA NERVOSO - ANATOMIA E FISIOLOGIA - Biologia com Prof. Kennedy",
-     "c": "Kennedy Ramos"
+     "c": "Kennedy Ramos",
+     "d": "49:14"
     },
     {
      "id": "f8dra4Nuxn8",
      "t": "SISTEMA ENDÓCRINO - HORMÔNIOS - FISIOLOGIA - Aula | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "47:17"
     },
     {
      "id": "HtR8BYdv0Rs",
      "t": "Biologia - Sistema Respiratório",
-     "c": "Proenem - Enem 2027"
+     "c": "Proenem - Enem 2027",
+     "d": "1:07:30"
+    },
+    {
+     "id": "cMbB-kDYGa4",
+     "t": "Biologia 1º Ano – A Fábrica Celular: Crescimento Celular, Mitose e Ciclo Celular",
+     "c": "Samuel Rocha",
+     "d": "6:47"
+    },
+    {
+     "id": "N33jWXzV8RU",
+     "t": "INTRODUÇÃO À CITOLOGIA - Citologia | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "34:48"
+    },
+    {
+     "id": "C5wehaJMyjE",
+     "t": "CÉLULAS EUCARIONTES E PROCARIONTES - DIFERENÇAS | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "20:39"
+    },
+    {
+     "id": "9Nf0EJtwxn0",
+     "t": "MEMBRANA PLASMÁTICA - CÉLULA - Citologia | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "31:28"
+    },
+    {
+     "id": "SDNc_5qXa0Q",
+     "t": "FOTOSSÍNTESE - FASE CLARA E ESCURA - AULA COMPLETA | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "32:47"
+    },
+    {
+     "id": "HBzPWeexCno",
+     "t": "FERMENTAÇÃO - RESPIRAÇÃO ANAERÓBIA - Prof. Paulo Jubilut",
+     "c": "Paulo Jubilut",
+     "d": "23:59"
+    },
+    {
+     "id": "dDa_o2_A8QU",
+     "t": "MITOSE E MEIOSE | Divisão Celular | Diferenças",
+     "c": "Kennedy Ramos",
+     "d": "40:49"
+    },
+    {
+     "id": "DMywZks5o5A",
+     "t": "SISTEMA REPRODUTOR MASCULINO - REPRODUÇÃO HUMANA - Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "26:02"
+    },
+    {
+     "id": "yJoNsLA2uu4",
+     "t": "SISTEMA REPRODUTOR FEMININO - CICLO MENSTRUAL E OVARIANO - Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "32:18"
+    },
+    {
+     "id": "p4DZ9HrOSeE",
+     "t": "EMBRIOLOGIA - DESENVOLVIMENTO EMBRIONÁRIO | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "29:09"
+    },
+    {
+     "id": "hVuHd8SgUr4",
+     "t": "2021 | 1ª Série | Biologia | Aula 52 - IST (Infecções Sexualmente Transmissíveis) I",
+     "c": "Aula Paraná",
+     "d": "25:02"
+    },
+    {
+     "id": "V6hXpRu1zzk",
+     "t": "2021 | 1ª Série | Biologia | Aula 53 - IST (Infecções Sexualmente Transmissíveis) II",
+     "c": "Aula Paraná",
+     "d": "25:31"
+    },
+    {
+     "id": "NG-cxpfK1ss",
+     "t": "2022 | 1ª Série | Biologia | Aula N3 - Nivelamento: Alimentação Saudável",
+     "c": "Aula Paraná",
+     "d": "25:04"
+    },
+    {
+     "id": "0fPazt-B994",
+     "t": "Sistema Circulatório | Prof. Paulo Jubilut",
+     "c": "Paulo Jubilut",
+     "d": "39:18"
+    },
+    {
+     "id": "mjrcoQE6kcE",
+     "t": "HOMEOSTASE E MECANISMOS DE FEEDBACK - Fisiologia | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "23:29"
+    },
+    {
+     "id": "djFj1-zHde4",
+     "t": "Sistema Respiratório | Prof. Paulo Jubilut",
+     "c": "Paulo Jubilut",
+     "d": "37:02"
+    },
+    {
+     "id": "I-OO-4Dhosw",
+     "t": "SISTEMA NERVOSO - FISIOLOGIA - Aula | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "38:55"
     }
-   ]
+   ],
+   "desc": "32 aulas: citologia (tipos celulares, membrana plasmática, organelas), bioquímica e metabolismo (fotossíntese, respiração celular, fermentação), divisão celular (mitose e meiose), embriologia e fisiologia humana (digestório, excretor, nervoso, endócrino, respiratório, circulatório, reprodutor e homeostase), ISTs, métodos contraceptivos e alimentação saudável."
   },
   {
    "slug": "segundo-ano-longas",
@@ -1046,84 +1164,197 @@
     {
      "id": "gcrn43B5HK8",
      "t": "TAXONOMIA - CLASSIFICAÇÃO DOS SERES VIVOS - Biologia com o Prof. Kennedy Ramos",
-     "c": "Kennedy Ramos"
+     "c": "Kennedy Ramos",
+     "d": "38:55"
     },
     {
      "id": "StO7aM4JUzc",
      "t": "VÍRUS - MICROBIOLOGIA - AULA | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "29:42"
     },
     {
      "id": "94dH_cu99-I",
      "t": "REINO MONERA - BACTÉRIAS  - Aula | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "42:43"
     },
     {
      "id": "u1ijYz37Ssw",
      "t": "REINO PROTISTA - PROTOCTISTA - PROTOZOÁRIOS Aula | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "32:55"
     },
     {
      "id": "Rhet3-4kWdg",
      "t": "REINO FUNGI: Tudo sobre FUNGOS pra você detonar na prova",
-     "c": "Paulo Jubilut"
+     "c": "Paulo Jubilut",
+     "d": "51:07"
     },
     {
      "id": "lW_pOyMy74w",
      "t": "SISTEMA IMUNOLÓGICO - Prof. Kennedy Ramos",
-     "c": "Kennedy Ramos"
+     "c": "Kennedy Ramos",
+     "d": "34:49"
     },
     {
      "id": "wX2T2CaVmaA",
      "t": "REINO ANIMALIA - INTRODUÇÃO À ZOOLOGIA - CONCEITOS | Aula - Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "26:46"
     },
     {
      "id": "I5YQU5BL8dk",
      "t": "ZOOLOGIA: REINO ANIMALIA - ANIMAIS INVERTEBRADOS",
-     "c": "Dáskalos"
+     "c": "Dáskalos",
+     "d": "24:54"
     },
     {
      "id": "4NODvYsNpOw",
      "t": "VERTEBRADOS - CARACTERÍSTICAS E GRUPOS - ZOOLOGIA | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "24:30"
     },
     {
      "id": "E9_1aDsj8Xk",
      "t": "INTRODUÇÃO À BOTÂNICA - Briófitas, Pteridófitas, Gimnospermas e Angiospermas - Prof. Kennedy Ramos",
-     "c": "Kennedy Ramos"
+     "c": "Kennedy Ramos",
+     "d": "30:41"
     },
     {
      "id": "uN7ZjHVLQMs",
      "t": "FISIOLOGIA VEGETAL - BOTÂNICA | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "35:16"
     },
     {
      "id": "emucgjvtdw0",
      "t": "INTRODUÇÃO À HISTOLOGIA - Histologia | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "25:11"
     },
     {
      "id": "J-b2P6kvGNM",
      "t": "TECIDO EPITELIAL - HISTOLOGIA - Aula | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "34:10"
     },
     {
      "id": "0fPazt-B994",
      "t": "Sistema Circulatório | Prof. Paulo Jubilut",
-     "c": "Paulo Jubilut"
+     "c": "Paulo Jubilut",
+     "d": "39:18"
     },
     {
      "id": "fTyk0wDZ4v0",
      "t": "TUDO QUE VOCÊ PRECISA SABER SOBRE O SISTEMA LINFÁTICO!",
-     "c": "Anatomia Fácil com Rogério Gozzi"
+     "c": "Anatomia Fácil com Rogério Gozzi",
+     "d": "58:56"
     },
     {
      "id": "INYoiieRVq0",
      "t": "INTRODUÇÃO AO SISTEMA ESQUELÉTICO - ÓSSEO -  | Biologia com Samuel Cunha",
-     "c": "Biologia com Samuel Cunha"
+     "c": "Biologia com Samuel Cunha",
+     "d": "28:19"
+    },
+    {
+     "id": "pJnPe3M013w",
+     "t": "SISTEMA IMUNOLÓGICO - Imunidade Inata e Adaptativa | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "28:29"
+    },
+    {
+     "id": "D7-MU1KSdC4",
+     "t": "PORÍFEROS - REINO ANIMALIA - ZOOLOGIA - Aula | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "26:01"
+    },
+    {
+     "id": "9aTe1jJ1QkU",
+     "t": "CNIDÁRIOS - REINO ANIMALIA - ZOOLOGIA - Aula | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "32:57"
+    },
+    {
+     "id": "LWa6QmOPZ80",
+     "t": "PLATELMINTOS - REINO ANIMALIA - ZOOLOGIA | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "34:43"
+    },
+    {
+     "id": "tFpNLghkvHQ",
+     "t": "NEMATELMINTOS - REINO ANIMALIA - ZOOLOGIA - Aula | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "33:07"
+    },
+    {
+     "id": "V6qoZ3nLrzQ",
+     "t": "Moluscos - Aula 19 - Módulo VI: Zoologia | Prof. Guilherme",
+     "c": "Prof. Guilherme Goulart - Biologia",
+     "d": "50:55"
+    },
+    {
+     "id": "BifQ3731tak",
+     "t": "ANELÍDEOS - REINO ANIMALIA - ZOOLOGIA - Aula | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "29:19"
+    },
+    {
+     "id": "FLKttCEWaiE",
+     "t": "ARTRÓPODES - PROFESSOR GUSTAVO",
+     "c": "Me Gusta Bio",
+     "d": "29:54"
+    },
+    {
+     "id": "XE7oNXBFbdQ",
+     "t": "Equinodermos - Aula 25 - Módulo VI: Zoologia | Prof. Guilherme",
+     "c": "Prof. Guilherme Goulart - Biologia",
+     "d": "26:16"
+    },
+    {
+     "id": "kEgm3fEpWeI",
+     "t": "HISTOLOGIA VEGETAL  PARTE 01 - BOTÂNICA - Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "25:30"
+    },
+    {
+     "id": "ZVJbHBqL-68",
+     "t": "ANGIOSPERMAS - BOTÂNICA - Aula | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "25:30"
+    },
+    {
+     "id": "QNq-y6bqmmM",
+     "t": "TECIDO CONJUNTIVO - CONCEITOS BÁSICOS - HISTOLOGIA HUMANA - Prof. Kennedy Ramos",
+     "c": "Kennedy Ramos",
+     "d": "26:39"
+    },
+    {
+     "id": "rpwNCVp2HRo",
+     "t": "TECIDO MUSCULAR - HISTOLOGIA | Biologia com Samuel Cunha",
+     "c": "Biologia com Samuel Cunha",
+     "d": "40:42"
+    },
+    {
+     "id": "KPXlmFnMwxY",
+     "t": "Tecido Nervoso - Aula 16 - Módulo VII: Histologia e Fisiologia Humana | Prof. Gui",
+     "c": "Prof. Guilherme Goulart - Biologia",
+     "d": "22:19"
+    },
+    {
+     "id": "aSB0hMDS2Ig",
+     "t": "Descomplicando o sistema muscular",
+     "c": "Anatomia Fácil com Rogério Gozzi",
+     "d": "42:59"
+    },
+    {
+     "id": "F3lkNi-zUHo",
+     "t": "2021 | 3ª Série | Biologia | Aula 58 - Espécies Exóticas Invasoras",
+     "c": "Aula Paraná",
+     "d": "24:48"
     }
-   ]
+   ],
+   "desc": "32 aulas: taxonomia, vírus e reinos (Monera, Protista, Fungi), zoologia (invertebrados, de poríferos a equinodermos, e vertebrados), botânica (grupos vegetais, angiospermas, histologia e fisiologia vegetal), histologia humana (epitelial, conjuntivo, muscular, nervoso), sistemas imunológico, linfático, circulatório, esquelético e muscular, e espécies exóticas invasoras."
   },
   {
    "slug": "terceiro-ano-longas",
