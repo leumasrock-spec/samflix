@@ -1,0 +1,244 @@
+[
+ {
+  "slug": "apoio-series",
+  "label": "Playlists por série",
+  "icon": "🎓",
+  "desc": "aulas longas de Biologia organizadas por ano",
+  "items": [
+   {
+    "t": "Biologia Ensino Médio – Aulas Longas (40 min+)",
+    "sub": "14 aulas · playlist no YouTube",
+    "img": "https://i.ytimg.com/vi/VwRVOcqWo2o/mqdefault.jpg",
+    "url": "https://www.youtube.com/playlist?list=PLIMhX7GUY0ZI",
+    "icon": "🎓"
+   },
+   {
+    "t": "Biologia Primeiro Ano – Aulas Longas (40 min+)",
+    "sub": "15 aulas · playlist no YouTube",
+    "img": "https://i.ytimg.com/vi/VwRVOcqWo2o/mqdefault.jpg",
+    "url": "https://www.youtube.com/playlist?list=PLQp8E3i-WgS0",
+    "icon": "📘"
+   },
+   {
+    "t": "Biologia Segundo Ano – Aulas Longas",
+    "sub": "16 aulas · playlist no YouTube",
+    "img": "https://i.ytimg.com/vi/gcrn43B5HK8/mqdefault.jpg",
+    "url": "https://www.youtube.com/playlist?list=PLfLQNEbzMRss",
+    "icon": "📗"
+   },
+   {
+    "t": "Biologia Terceiro Ano – Aulas Longas",
+    "sub": "32 aulas · playlist no YouTube",
+    "img": "https://i.ytimg.com/vi/nJr2ixAnisw/mqdefault.jpg",
+    "url": "https://www.youtube.com/playlist?list=PLSuISMS9vuL8",
+    "icon": "📙"
+   }
+  ]
+ },
+ {
+  "slug": "apoio-blog",
+  "label": "Blog do professor",
+  "icon": "📝",
+  "desc": "leumasrock.blogspot.com · resumos e playlists comentadas",
+  "items": [
+   {
+    "t": "Biologia com o Prof. Samuel (blog)",
+    "sub": "página inicial do blog",
+    "url": "https://leumasrock.blogspot.com/",
+    "icon": "🌿"
+   },
+   {
+    "t": "Resumo: Leis de Mendel",
+    "sub": "post no blog",
+    "url": "https://leumasrock.blogspot.com/2026/11/resumo-leis-de-mendel.html",
+    "icon": "📝"
+   },
+   {
+    "t": "Resumo: Ciclos biogeoquímicos",
+    "sub": "post no blog",
+    "url": "https://leumasrock.blogspot.com/2026/11/resumo-ciclos-biogeoquimicos.html",
+    "icon": "📝"
+   },
+   {
+    "t": "Playlist de Biologia do 3º ano: 32 aulas completas",
+    "sub": "post no blog",
+    "url": "https://leumasrock.blogspot.com/2026/11/playlist-de-biologia-do-3-ano-32-aulas.html",
+    "icon": "📙"
+   },
+   {
+    "t": "Playlist de Biologia do 2º ano: 16 aulas completas",
+    "sub": "post no blog",
+    "url": "https://leumasrock.blogspot.com/2026/11/playlist-de-biologia-do-2-ano-16-aulas.html",
+    "icon": "📗"
+   },
+   {
+    "t": "Playlist de Biologia do 1º ano: 15 aulas completas",
+    "sub": "post no blog",
+    "url": "https://leumasrock.blogspot.com/2026/11/playlist-de-biologia-do-1-ano-15-aulas.html",
+    "icon": "📘"
+   },
+   {
+    "t": "Bem-vindos ao Biologia com o Prof. Samuel!",
+    "sub": "post no blog",
+    "url": "https://leumasrock.blogspot.com/2026/11/bem-vindos-ao-biologia-com-o-prof-samuel.html",
+    "icon": "🌿"
+   }
+  ]
+ },
+ {
+  "slug": "apoio-notebooks",
+  "label": "Notebooks de estudo (NotebookLM)",
+  "icon": "📓",
+  "desc": "por série e por tema",
+  "items": [
+   {
+    "t": "Biologia 1º ano",
+    "sub": "Notebook (NotebookLM)",
+    "url": "https://notebook.google.com/notebook/d59e14d5-62fb-489d-a57a-21ddd44f7f50",
+    "icon": "🧬"
+   },
+   {
+    "t": "Biologia 2º ano",
+    "sub": "Notebook (NotebookLM)",
+    "url": "https://notebook.google.com/notebook/549327c7-b06d-451c-a2c7-174b2d30063d",
+    "icon": "🦠"
+   },
+   {
+    "t": "Biologia 3º ano",
+    "sub": "Notebook (NotebookLM)",
+    "url": "https://notebook.google.com/notebook/7f7a043d-2d7d-4f09-b81b-779a9a3a7c65",
+    "icon": "🧠"
+   },
+   {
+    "t": "Apresentações de Biologia 2026",
+    "sub": "Notebook (NotebookLM)",
+    "url": "https://notebook.google.com/notebook/444a07ce-00f1-4d2a-bed7-ddb30b7d0185",
+    "icon": "🎞️"
+   },
+   {
+    "t": "Arquivo de aulas de Biologia",
+    "sub": "Notebook (NotebookLM)",
+    "url": "https://notebook.google.com/notebook/430dfb4d-d887-4748-b6fa-9a0b4a7254d5",
+    "icon": "📚"
+   },
+   {
+    "t": "Índice por tema - Biologia",
+    "sub": "Notebook (NotebookLM)",
+    "url": "https://notebook.google.com/notebook/83b55df0-b6e8-4a4e-b31e-0a60bb54351c",
+    "icon": "🗂️"
+   },
+   {
+    "t": "Ensino Fundamental - Ciências",
+    "sub": "Notebook (NotebookLM)",
+    "url": "https://notebook.google.com/notebook/cd1b94c5-c334-405f-9a29-3e9761b1fa0d",
+    "icon": "🌱"
+   },
+   {
+    "t": "Material de Biologia Bioflix - Parte 1",
+    "sub": "Notebook (NotebookLM)",
+    "url": "https://notebook.google.com/notebook/4f7d0306-1b51-4a66-a4f3-59406282ce21",
+    "icon": "🎬"
+   },
+   {
+    "t": "Material de Biologia Bioflix - Parte 2",
+    "sub": "Notebook (NotebookLM)",
+    "url": "https://notebook.google.com/notebook/e643cd4e-3fe8-44f5-a7fb-65fbd2d89d3f",
+    "icon": "🌊"
+   }
+  ]
+ },
+ {
+  "slug": "apoio-pastas",
+  "label": "Pastas de aulas e atividades",
+  "icon": "📁",
+  "desc": "Google Drive",
+  "items": [
+   {
+    "t": "MATERIAL DE BIOLOGIA (Bioflix, Jônatas)",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1-ftb5iARJTQP5Y9_-Ob9g28iiO4E7L3J?usp=sharing",
+    "icon": "📂"
+   },
+   {
+    "t": "Aulas já ministradas",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1vXL4_OwbyRbNAPjrmFpaJGiYi8-NScW6?usp=sharing",
+    "icon": "✅"
+   },
+   {
+    "t": "Aulas em andamento",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/14hVJ2sRKhrJIokniJ55mjO4fr_Rvf1p4?usp=sharing",
+    "icon": "📖"
+   },
+   {
+    "t": "Atividades em andamento",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1Jw0wBLo-JBORzMJKc_ust9sAREs-U2RX?usp=sharing",
+    "icon": "✏️"
+   },
+   {
+    "t": "Material de Biologia Bioflix",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1uQXU0uzBpWOo0kNPI3aKse7sMhq4mQMQ?usp=sharing",
+    "icon": "🎬"
+   }
+  ]
+ },
+ {
+  "slug": "apoio-outros",
+  "label": "Outros recursos",
+  "icon": "🧰",
+  "desc": "apresentações, imagens e livros (Google Drive)",
+  "items": [
+   {
+    "t": "Apresentação reprodução",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1_cm8p5hQIs6lJ-UBV2UE0XzaODwwpg2v?usp=sharing",
+    "icon": "🧫"
+   },
+   {
+    "t": "Reino Protista - apresentação",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1jMf_BjcQAFGdoooTjS4AOZ-Mh14Cchnr?usp=sharing",
+    "icon": "🔬"
+   },
+   {
+    "t": "Hereditariedade",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1ku8HN50vLirRFljOYMUbyhF-yZE5OnSh?usp=sharing",
+    "icon": "🧬"
+   },
+   {
+    "t": "Fungos",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1JvY3lqhDoRbPYcBGWLz_v_SLH4ar2uVV?usp=sharing",
+    "icon": "🍄"
+   },
+   {
+    "t": "Imagens de Biologia",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1cwUNW3nFxm63FjLCiE2rw6NDfd_ZLXKX?usp=sharing",
+    "icon": "🖼️"
+   },
+   {
+    "t": "Imagens - mapa mental Som",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1aS0qaET2qVCwvO0f6kW6yVUUm6LWIC-B?usp=sharing",
+    "icon": "🔊"
+   },
+   {
+    "t": "Biologia e Química para pesquisa",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1nYeULS2xHK4I6t-emNpxpetVlX1c_0zn?usp=sharing",
+    "icon": "⚗️"
+   },
+   {
+    "t": "Livros",
+    "sub": "Pasta no Google Drive",
+    "url": "https://drive.google.com/drive/folders/1Ms_DPSpb6-NQkEaOq37LXK3LylEi0Y07?usp=sharing",
+    "icon": "📚"
+   }
+  ]
+ }
+]

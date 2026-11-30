@@ -1,0 +1,565 @@
+{
+ "site": "https://bioresumido.com/",
+ "note": "o site exige login para abrir os modelos",
+ "fonte": "https://bioresumido.com/explorar (bundle público)",
+ "cats": [
+  {
+   "slug": "br-sistemas",
+   "label": "Sistemas",
+   "icon": "🫀",
+   "desc": "Cardiovascular, nervoso, esquelético e mais",
+   "items": [
+    {
+     "t": "Sistemas – visão geral",
+     "sub": "Cardiovascular, nervoso, esquelético e mais",
+     "img": "https://bioresumido.com/assets/sistemas-CnYj2u-y.webp",
+     "url": "https://bioresumido.com/",
+     "over": true
+    },
+    {
+     "t": "Sistema cardiovascular",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-cardiovascular-aD75o38P.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema nervoso",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-nervoso-Clne6RFE.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema esquelético",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-esqueletico-CKraqbI5.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema muscular",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-muscular-8Aub_x2B.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema respiratório",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-respiratorio-CrMiojNd.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema digestório",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-digestorio-BFGutJhq.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema urinário",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-urinario-wlFHTBbZ.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema reprodutor",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-reprodutor-CC4glg3a.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema endócrino",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-endocrino-PNCY5k2c.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema imunológico",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-imunologico-Cvzei3v8.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sistema tegumentar",
+     "sub": "Sistemas do corpo humano",
+     "img": "https://bioresumido.com/assets/sistema-tegumentar-CcZrxu0D.webp",
+     "url": "https://bioresumido.com/"
+    }
+   ]
+  },
+  {
+   "slug": "br-citologia",
+   "label": "Citologia",
+   "icon": "🔬",
+   "desc": "Células, organelas e estruturas",
+   "items": [
+    {
+     "t": "Citologia – visão geral",
+     "sub": "Células, organelas e estruturas",
+     "img": "https://bioresumido.com/assets/citologia-Bsr3nmbW.webp",
+     "url": "https://bioresumido.com/",
+     "over": true
+    },
+    {
+     "t": "Célula bacteriana",
+     "sub": "Organização celular",
+     "img": "https://bioresumido.com/assets/celula-bacteriana-D7_q3J1h.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Célula animal",
+     "sub": "Organização celular",
+     "img": "https://bioresumido.com/assets/celula-animal-D953dR24.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Célula vegetal",
+     "sub": "Organização celular",
+     "img": "https://bioresumido.com/assets/celula-vegetal-DHNQ4TQB.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Núcleo",
+     "sub": "Organelas",
+     "img": "https://bioresumido.com/assets/nucleo-pE7LgI8B.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Mitocôndria",
+     "sub": "Organelas",
+     "img": "https://bioresumido.com/assets/mitocondria-DTQEtIRi.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Ribossomo",
+     "sub": "Organelas",
+     "img": "https://bioresumido.com/assets/ribossomo-Bsjz7sCR.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Complexo de Golgi",
+     "sub": "Organelas",
+     "img": "https://bioresumido.com/assets/complexo-de-golgi-CfWp8ENP.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Retículo endoplasmático",
+     "sub": "Organelas",
+     "img": "https://bioresumido.com/assets/reticulo-endoplasmatico-BSZrxTv3.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Lisossomo",
+     "sub": "Organelas",
+     "img": "https://bioresumido.com/assets/lisossomo-Bf74GVCa.webp",
+     "url": "https://bioresumido.com/"
+    }
+   ]
+  },
+  {
+   "slug": "br-histologia",
+   "label": "Histologia",
+   "icon": "🧫",
+   "desc": "Tecidos animais e vegetais",
+   "items": [
+    {
+     "t": "Histologia – visão geral",
+     "sub": "Tecidos animais e vegetais",
+     "img": "https://bioresumido.com/assets/histologia-DTyZJWV9.webp",
+     "url": "https://bioresumido.com/",
+     "over": true
+    },
+    {
+     "t": "Tecido epitelial",
+     "sub": "Tecidos animais",
+     "img": "https://bioresumido.com/assets/tecido-epitelial-Uk_m5yUS.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Tecido conjuntivo",
+     "sub": "Tecidos animais",
+     "img": "https://bioresumido.com/assets/tecido-conjuntivo-B4SeeVXK.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Tecido adiposo",
+     "sub": "Tecidos animais",
+     "img": "https://bioresumido.com/assets/tecido-adiposo-C2G32q7C.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Tecido cartilaginoso",
+     "sub": "Tecidos animais",
+     "img": "https://bioresumido.com/assets/tecido-cartilaginoso-Bp_ANqrF.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Tecido ósseo",
+     "sub": "Tecidos animais",
+     "img": "https://bioresumido.com/assets/tecido-osseo-CuLjzMYK.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Sangue",
+     "sub": "Tecidos animais",
+     "img": "https://bioresumido.com/assets/sangue-YdDOULkg.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Tecido muscular",
+     "sub": "Tecidos animais",
+     "img": "https://bioresumido.com/assets/tecido-muscular-D03M87vR.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Tecido nervoso",
+     "sub": "Tecidos animais",
+     "img": "https://bioresumido.com/assets/tecido-nervoso-CDQn66fU.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Tecidos vegetais",
+     "sub": "Tecidos vegetais",
+     "img": "https://bioresumido.com/assets/tecidos-vegetais-DlazU3Kp.webp",
+     "url": "https://bioresumido.com/"
+    }
+   ]
+  },
+  {
+   "slug": "br-genetica",
+   "label": "Genética",
+   "icon": "🧬",
+   "desc": "DNA, RNA e hereditariedade",
+   "items": [
+    {
+     "t": "Genética – visão geral",
+     "sub": "DNA, RNA e hereditariedade",
+     "img": "https://bioresumido.com/assets/genetica-qaF1MB28.webp",
+     "url": "https://bioresumido.com/",
+     "over": true
+    },
+    {
+     "t": "DNA",
+     "sub": "Material genético",
+     "img": "https://bioresumido.com/assets/dna-CWwLdn7-.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "RNA",
+     "sub": "Material genético",
+     "img": "https://bioresumido.com/assets/rna-BJ9u5ODY.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Cromossomo",
+     "sub": "Material genético",
+     "img": "https://bioresumido.com/assets/cromossomo-DL5R91T9.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Gene",
+     "sub": "Material genético",
+     "img": "https://bioresumido.com/assets/gene-DkTH5KEs.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Mitose",
+     "sub": "Divisão celular",
+     "img": "https://bioresumido.com/assets/mitose-BvlqjAde.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Meiose",
+     "sub": "Divisão celular",
+     "img": "https://bioresumido.com/assets/meiose-SI-MewS6.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Cariótipo",
+     "sub": "Hereditariedade",
+     "img": "https://bioresumido.com/assets/cariotipo-CAoWZ0B4.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Mutação",
+     "sub": "Hereditariedade",
+     "img": "https://bioresumido.com/assets/mutacao-DXiphcFL.webp",
+     "url": "https://bioresumido.com/"
+    }
+   ]
+  },
+  {
+   "slug": "br-embriologia",
+   "label": "Embriologia",
+   "icon": "👶",
+   "desc": "Desenvolvimento embrionário",
+   "items": [
+    {
+     "t": "Embriologia – visão geral",
+     "sub": "Desenvolvimento embrionário",
+     "img": "https://bioresumido.com/assets/embriologia-BccaQCoM.webp",
+     "url": "https://bioresumido.com/",
+     "over": true
+    },
+    {
+     "t": "Zigoto",
+     "sub": "Desenvolvimento inicial",
+     "img": "https://bioresumido.com/assets/zigoto-CRCnD5ls.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Mórula",
+     "sub": "Desenvolvimento inicial",
+     "img": "https://bioresumido.com/assets/morula-VQhoIq6z.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Blástula",
+     "sub": "Desenvolvimento inicial",
+     "img": "https://bioresumido.com/assets/blastula-CfUn4MwM.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Gástrula",
+     "sub": "Desenvolvimento inicial",
+     "img": "https://bioresumido.com/assets/gastrula-F0zCW28n.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Nêurula",
+     "sub": "Desenvolvimento inicial",
+     "img": "https://bioresumido.com/assets/neurula-DVa2YjWr.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Folhetos germinativos",
+     "sub": "Formação embrionária",
+     "img": "https://bioresumido.com/assets/folhetos-germinativos-DeZYW4gt.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Organogênese",
+     "sub": "Formação embrionária",
+     "img": "https://bioresumido.com/assets/organogenese-BsuWLO1R.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Anexos embrionários",
+     "sub": "Anexos embrionários",
+     "img": "https://bioresumido.com/assets/anexos-embrionarios-0vyPNHld.webp",
+     "url": "https://bioresumido.com/"
+    }
+   ]
+  },
+  {
+   "slug": "br-botanica",
+   "label": "Botânica",
+   "icon": "🌿",
+   "desc": "Plantas e fisiologia vegetal",
+   "items": [
+    {
+     "t": "Botânica – visão geral",
+     "sub": "Plantas e fisiologia vegetal",
+     "img": "https://bioresumido.com/assets/botanica-BDGK0Hey.webp",
+     "url": "https://bioresumido.com/",
+     "over": true
+    },
+    {
+     "t": "Raiz",
+     "sub": "Estruturas vegetais",
+     "img": "https://bioresumido.com/assets/raiz-DPmV0K--.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Caule",
+     "sub": "Estruturas vegetais",
+     "img": "https://bioresumido.com/assets/caule-BFBZFg5R.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Folha",
+     "sub": "Estruturas vegetais",
+     "img": "https://bioresumido.com/assets/folha-CHModl3O.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Flor",
+     "sub": "Estruturas vegetais",
+     "img": "https://bioresumido.com/assets/flor-BtabMDvO.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Fruto",
+     "sub": "Estruturas vegetais",
+     "img": "https://bioresumido.com/assets/fruto-C3ciUODq.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Semente",
+     "sub": "Estruturas vegetais",
+     "img": "https://bioresumido.com/assets/semente-BhRRHL86.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Fotossíntese",
+     "sub": "Fisiologia vegetal",
+     "img": "https://bioresumido.com/assets/fotossintese-BWDQLDTY.webp",
+     "url": "https://bioresumido.com/"
+    }
+   ]
+  },
+  {
+   "slug": "br-zoologia",
+   "label": "Zoologia",
+   "icon": "🦎",
+   "desc": "Invertebrados e vertebrados",
+   "items": [
+    {
+     "t": "Zoologia – visão geral",
+     "sub": "Invertebrados e vertebrados",
+     "img": "https://bioresumido.com/assets/zoologia-BPocCVIx.webp",
+     "url": "https://bioresumido.com/",
+     "over": true
+    },
+    {
+     "t": "Poríferos",
+     "sub": "Invertebrados",
+     "img": "https://bioresumido.com/assets/poriferos-BB8dXCES.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Cnidários",
+     "sub": "Invertebrados",
+     "img": "https://bioresumido.com/assets/cnidarios-DqWqkwFE.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Platelmintos",
+     "sub": "Invertebrados",
+     "img": "https://bioresumido.com/assets/platelmintos-ChCZHsuh.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Nematódeos",
+     "sub": "Invertebrados",
+     "img": "https://bioresumido.com/assets/nematodeos-MCAHxG_r.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Anelídeos",
+     "sub": "Invertebrados",
+     "img": "https://bioresumido.com/assets/aneliedeos-BvMsmTLR.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Moluscos",
+     "sub": "Invertebrados",
+     "img": "https://bioresumido.com/assets/moluscos-BEdbQOvg.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Artrópodes",
+     "sub": "Invertebrados",
+     "img": "https://bioresumido.com/assets/artropodes-FnzrYjk6.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Cordados",
+     "sub": "Vertebrados",
+     "img": "https://bioresumido.com/assets/cordados-Cfp88BlA.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Peixes",
+     "sub": "Vertebrados",
+     "img": "https://bioresumido.com/assets/peixes-DVfWN23e.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Anfíbios",
+     "sub": "Vertebrados",
+     "img": "https://bioresumido.com/assets/anfibios-BXEMuX9E.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Répteis",
+     "sub": "Vertebrados",
+     "img": "https://bioresumido.com/assets/repteis-DQFMl-Iy.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Aves",
+     "sub": "Vertebrados",
+     "img": "https://bioresumido.com/assets/aves-BuyJr0QV.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Mamíferos",
+     "sub": "Vertebrados",
+     "img": "https://bioresumido.com/assets/mamiferos-DikNwPXy.webp",
+     "url": "https://bioresumido.com/"
+    }
+   ]
+  },
+  {
+   "slug": "br-microbiologia",
+   "label": "Microbiologia",
+   "icon": "🦠",
+   "desc": "Vírus, bactérias, fungos e protozoários",
+   "items": [
+    {
+     "t": "Microbiologia – visão geral",
+     "sub": "Vírus, bactérias, fungos e protozoários",
+     "img": "https://bioresumido.com/assets/microbiologia-D8hAFuuT.webp",
+     "url": "https://bioresumido.com/",
+     "over": true
+    },
+    {
+     "t": "Vírus",
+     "sub": "Vírus",
+     "img": "https://bioresumido.com/assets/virus-C8Eol-3w.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Bacteriófago",
+     "sub": "Vírus",
+     "img": "https://bioresumido.com/assets/bacteriofago-LyPkZzzM.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Bactéria",
+     "sub": "Bactérias",
+     "img": "https://bioresumido.com/assets/bacteria-BXqaLSQJ.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Archaea",
+     "sub": "Bactérias",
+     "img": "https://bioresumido.com/assets/archaea-SpoBg9cE.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Fungo",
+     "sub": "Fungos",
+     "img": "https://bioresumido.com/assets/fungo-D3Iw4QKw.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Levedura",
+     "sub": "Fungos",
+     "img": "https://bioresumido.com/assets/levedura-h7Szz5m-.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Protozoário",
+     "sub": "Protozoários",
+     "img": "https://bioresumido.com/assets/protozoario-Cg19ajzz.webp",
+     "url": "https://bioresumido.com/"
+    },
+    {
+     "t": "Alga unicelular",
+     "sub": "Protozoários",
+     "img": "https://bioresumido.com/assets/alga-unicelular-CEIGmoXL.webp",
+     "url": "https://bioresumido.com/"
+    }
+   ]
+  }
+ ]
+}
