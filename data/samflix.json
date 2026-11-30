@@ -3796,13 +3796,6 @@
  ],
  "links": [
   {
-   "section": "site",
-   "label": "BioResumido 3D - Biologia",
-   "icon": "🧫",
-   "url": "https://bioresumido.com/",
-   "desc": "Todos os modelos biológicos em 3D (citologia, vírus, histologia e mais) · o site exige login para abrir os modelos"
-  },
-  {
    "section": "notebooks",
    "label": "Biologia 1º ano",
    "icon": "🧬",
