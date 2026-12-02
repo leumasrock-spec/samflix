@@ -47,6 +47,12 @@ for pid,slug,label,icon,owner in cats:
     if slug in DESC: cat["desc"]=DESC[slug]
     out.append(cat)
     print(label,len(vids))
+# Playlist "Curiosidades Mundiais" (CSV verificado; yt-dlp às vezes não lista os itens)
+_cm=json.load(open('data/curiosidades_mundiais.json'))
+# insere após o 3º ano, se existir
+_ix=next((i for i,c in enumerate(out) if c['slug']=='terceiro-ano-longas'), len(out)-1)
+out.insert(_ix+1, _cm)
+print(_cm['label'], len(_cm['videos']))
 out.append({"slug":"saneamento","label":"Saneamento – vídeos de referência","icon":"💧","owner":"Drive: videos.txt","playlist":None,"orig":"videos.txt",
  "videos":[{"id":"OzS8VZS3Axs","t":"Sistema de Abastecimento de Água para iniciantes","c":"Trecos de Engenharia"},
   {"id":"Cse-8p1R6Cs","t":"Episódio #2 – Tipos de reservatórios","c":"Eng. Aldo Gaiotto"},
