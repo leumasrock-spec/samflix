@@ -20,7 +20,6 @@ cats=[
  ("PLQp8E3i-WgS0","primeiro-ano-longas","Biologia Primeiro Ano – Aulas Longas","📘","Samuel Rocha"),
  ("PLfLQNEbzMRss","segundo-ano-longas","Biologia Segundo Ano – Aulas Longas","📗","Samuel Rocha"),
  ("PLSuISMS9vuL8","terceiro-ano-longas","Biologia Terceiro Ano – Aulas Longas","📙","Samuel Rocha"),
- ("PLeoquCMS-lsw","discovery","Canal Discovery","📺","Samuel Rocha"),
  ("PLfya8PnF3c4Y","animais","Animais exóticos","🦎","Samuel Rocha"),
  ("PLPIoLgkWJ_0I","culturas","Cultura e povos do mundo","🌍","Samuel Rocha"),
  ("PLYVSodBzQ5vo","leis","Leis Ambientais – Estudo","⚖️","Samuel Rocha"),
@@ -53,6 +52,11 @@ _cm=json.load(open('data/curiosidades_mundiais.json'))
 _ix=next((i for i,c in enumerate(out) if c['slug']=='terceiro-ano-longas'), len(out)-1)
 out.insert(_ix+1, _cm)
 print(_cm['label'], len(_cm['videos']))
+# Canal Discovery: 24 vídeos verificados dos canais oficiais (não usar a playlist antiga)
+_disc=json.load(open('data/discovery.json'))
+_ix=next((i for i,c in enumerate(out) if c['slug']=='curiosidades-mundiais'), _ix)
+out.insert(_ix+1, _disc)
+print(_disc['label'], len(_disc['videos']))
 out.append({"slug":"saneamento","label":"Saneamento – vídeos de referência","icon":"💧","owner":"Drive: videos.txt","playlist":None,"orig":"videos.txt",
  "videos":[{"id":"OzS8VZS3Axs","t":"Sistema de Abastecimento de Água para iniciantes","c":"Trecos de Engenharia"},
   {"id":"Cse-8p1R6Cs","t":"Episódio #2 – Tipos de reservatórios","c":"Eng. Aldo Gaiotto"},

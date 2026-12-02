@@ -1,0 +1,155 @@
+{
+ "slug": "discovery",
+ "label": "Canal Discovery",
+ "icon": "📺",
+ "owner": "Samuel Rocha",
+ "playlist": null,
+ "orig": "Canal Discovery",
+ "desc": "24 vídeos curtos dos canais oficiais do grupo Discovery (Discovery Brasil, Discovery, Animal Planet Brasil e Discovery Kids Brasil), escolhidos para uso em aula: biologia, ciências, história e tecnologia.",
+ "videos": [
+  {
+   "id": "9KqjOSZjioI",
+   "t": "Uma mãe coruja protege seus filhotes de um tornado | Natureza Extrema | Discovery Brasil",
+   "c": "Discovery Brasil",
+   "d": "3:38"
+  },
+  {
+   "id": "QpFf1rtsJe8",
+   "t": "Chimpanzés cavam para sobreviver ao calor extremo | Natureza Extrema | Discovery Brasil",
+   "c": "Discovery Brasil",
+   "d": "4:57"
+  },
+  {
+   "id": "nOvdSNDiro4",
+   "t": "Dois guepardos ficam presos por uma inundação no Quênia | Natureza Extrema | Discovery Brasil",
+   "c": "Discovery Brasil",
+   "d": "4:59"
+  },
+  {
+   "id": "L7ofVBxbEOo",
+   "t": "O derretimento do gelo força uma ursa-polar a mudar de estratégia | Natureza Extrema | Discovery",
+   "c": "Discovery Brasil",
+   "d": "4:02"
+  },
+  {
+   "id": "pnRkEuTi-MQ",
+   "t": "A incrível rotina por trás da alimentação dos tubarões-baleia | O Aquário | Animal Planet Brasil",
+   "c": "Animal Planet Brasil",
+   "d": "4:39"
+  },
+  {
+   "id": "VsZpViUbWL4",
+   "t": "O delicado romance entre dois ocapis ameaçados de extinção | O Zoológico | Animal Planet Brasil",
+   "c": "Animal Planet Brasil",
+   "d": "4:01"
+  },
+  {
+   "id": "HiaN5Zax8Zg",
+   "t": "Nasce o primeiro papagaio-do-mar-do-atlântico do zoológico | O Zoológico | Animal Planet Brasil",
+   "c": "Animal Planet Brasil",
+   "d": "4:41"
+  },
+  {
+   "id": "vK3vYAnuy0U",
+   "t": "Otto chega ao zoológico para se juntar aos cavalos-de-przewalski | O Zoológico | Animal Planet",
+   "c": "Animal Planet Brasil",
+   "d": "5:10"
+  },
+  {
+   "id": "_JRwCsO7Nio",
+   "t": "As raias-prego adultas passam por uma importante avaliação médica | O Aquário | Animal Planet Brasil",
+   "c": "Animal Planet Brasil",
+   "d": "5:04"
+  },
+  {
+   "id": "rZmpwJOFcmc",
+   "t": "Baía Falsa abriga tubarões-vaca da época jurássica | Tubarões Pré-Históricos: Novos Mundos",
+   "c": "Animal Planet Brasil",
+   "d": "4:57"
+  },
+  {
+   "id": "wK0EBPFLYds",
+   "t": "Diving with Bull Sharks — What's Their Favorite Snack? 😋 | Shark Week | Discovery",
+   "c": "Discovery",
+   "d": "10:02"
+  },
+  {
+   "id": "2rK-TixkDfk",
+   "t": "Diving With THOUSANDS Of Sharks!? | Alien Sharks: Untamed America | Shark Week",
+   "c": "Discovery",
+   "d": "3:16"
+  },
+  {
+   "id": "OF9QB--eDGQ",
+   "t": "O tanque projetado para entrar no tornado | No Olho da Tempestade: Caçadores de Tornados | Discovery",
+   "c": "Discovery Brasil",
+   "d": "5:02"
+  },
+  {
+   "id": "gheUv50lDjw",
+   "t": "Will Vollman persegue a tempestade | No Olho da Tempestade: Caçadores de Tornados | Discovery Brasil",
+   "c": "Discovery Brasil",
+   "d": "3:26"
+  },
+  {
+   "id": "LE3nyzhLK3Q",
+   "t": "Drone térmico é usado na busca por elefantes na aldeia | Criaturas Misteriosas com Forrest Galante",
+   "c": "Animal Planet Brasil",
+   "d": "4:40"
+  },
+  {
+   "id": "j3wduHRi5fw",
+   "t": "King Ramses III's Burial Chamber | Assassination in the Valley of the Kings | Discovery",
+   "c": "Discovery",
+   "d": "3:11"
+  },
+  {
+   "id": "8m6XYsKZQGA",
+   "t": "Hidden Inca Tunnels Beneath Peru's Streets? | Expedition Unknown | Discovery",
+   "c": "Discovery",
+   "d": "3:05"
+  },
+  {
+   "id": "bBAolQcR37c",
+   "t": "Templo Maia Descoberto Surpreende Josh Gates | Rumo ao Desconhecido | Discovery Brasil",
+   "c": "Discovery Brasil",
+   "d": "5:12"
+  },
+  {
+   "id": "6yR7G96cqqQ",
+   "t": "Escaneamento Revela Complexo Maia com Possíveis Tumbas Reais | Rumo ao Desconhecido | Discovery",
+   "c": "Discovery Brasil",
+   "d": "4:46"
+  },
+  {
+   "id": "Ze69EI-zD64",
+   "t": "Josh Investiga a Megacidade Maia Perdida na Guatemala | Rumo ao Desconhecido | Discovery Brasil",
+   "c": "Discovery Brasil",
+   "d": "5:15"
+  },
+  {
+   "id": "hu50tcSJW7w",
+   "t": "Expedição Busca a Construção Mais Antiga do Reino Unido | Rumo ao Desconhecido | Discovery Brasil",
+   "c": "Discovery Brasil",
+   "d": "5:00"
+  },
+  {
+   "id": "oUhgCRJbcLM",
+   "t": "A ciência está em toda parte 🔭 O Show da Luna | Discovery kids",
+   "c": "Discovery Kids Brasil",
+   "d": "8:04"
+  },
+  {
+   "id": "64sXDqy5quM",
+   "t": "Curiosidade da Ciência 💡O Show da Luna | Discovery Kids",
+   "c": "Discovery Kids Brasil",
+   "d": "4:58"
+  },
+  {
+   "id": "0-Pwdbv3eEw",
+   "t": "Descubra Como o Mundo Funciona 🗺️O Show da Luna | Discovery Kids",
+   "c": "Discovery Kids Brasil",
+   "d": "8:25"
+  }
+ ]
+}
