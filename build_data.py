@@ -57,6 +57,11 @@ _disc=json.load(open('data/discovery.json'))
 _ix=next((i for i,c in enumerate(out) if c['slug']=='curiosidades-mundiais'), _ix)
 out.insert(_ix+1, _disc)
 print(_disc['label'], len(_disc['videos']))
+# Playlist completa antiga do Canal Discovery (140 vídeos, PLeoquCMS-lsw)
+_disc_pl=json.load(open('data/discovery_playlist.json'))
+_ix=next((i for i,c in enumerate(out) if c['slug']=='discovery'), _ix)
+out.insert(_ix+1, _disc_pl)
+print(_disc_pl['label'], len(_disc_pl['videos']))
 out.append({"slug":"saneamento","label":"Saneamento – vídeos de referência","icon":"💧","owner":"Drive: videos.txt","playlist":None,"orig":"videos.txt",
  "videos":[{"id":"OzS8VZS3Axs","t":"Sistema de Abastecimento de Água para iniciantes","c":"Trecos de Engenharia"},
   {"id":"Cse-8p1R6Cs","t":"Episódio #2 – Tipos de reservatórios","c":"Eng. Aldo Gaiotto"},
